@@ -28,7 +28,6 @@ kit-digital-el-roble/
 ├── privacidad.html             # Página de Política de Privacidad (LOPDP)
 ├── README.md                   # Documentación general del repositorio
 ├── styles.css                  # Estilos corporativos y reglas responsive
-
 ├── img/
 │   ├── logo-el-roble.svg
 │   ├── obra-gris.svg
