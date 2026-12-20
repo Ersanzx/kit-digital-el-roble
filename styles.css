@@ -199,6 +199,39 @@ body {
   margin-top: 0.5rem;
 }
 
+/* =========================================================
+   Ajustes de diseño adaptable para pantallas móviles
+   ========================================================= */
+.accordion-button:not(.collapsed) {
+  background-color: #eef5f0;
+  color: var(--color-primario);
+}
+
+@media (max-width: 768px) {
+  .seccion-bloque {
+    padding: 2.5rem 0;
+  }
+
+  .hero-roble {
+    padding: 1.75rem 0;
+    text-align: left;
+  }
+
+  .hero-roble .display-5 {
+    font-size: 2rem;
+  }
+
+  .caja-formulario,
+  .caja-canal {
+    padding: 1.25rem;
+  }
+
+  .btn-roble-nav {
+    margin-top: 0.5rem;
+    display: inline-block;
+    text-align: center;
+  }
+}
 /* Pie de página */
 .pie-roble {
   background-color: var(--color-oscuro);
