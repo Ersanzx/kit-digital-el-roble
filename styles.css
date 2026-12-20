@@ -1,0 +1,205 @@
+/* =========================================================
+   Estilos Corporativos — Ferretería y Distribuidora El Roble
+   ========================================================= */
+
+:root {
+  --color-primario: #1b4332;      /* Verde roble oscuro (confianza y solidez) */
+  --color-secundario: #2d6a4f;    /* Verde medio */
+  --color-acento: #c87419;        /* Madera roble / ámbar (alto contraste) */
+  --color-acento-hover: #a65d10;
+  --color-oscuro: #1f2933;        /* Gris pizarra oscuro */
+  --color-claro: #f4f6f4;         /* Fondo neutro suave */
+  --color-borde: #d8e2dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--color-oscuro);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Barra de navegación (#menu-principal: ID único) */
+#menu-principal {
+  background-color: var(--color-primario);
+  padding: 0.75rem 0;
+}
+
+#menu-principal .nav-link {
+  color: #f8f9fa;
+  font-weight: 500;
+}
+
+#menu-principal .nav-link:hover,
+#menu-principal .nav-link:focus {
+  color: #ffd166;
+}
+
+.btn-roble-nav {
+  background-color: var(--color-acento);
+  color: #ffffff !important;
+  border-radius: 6px;
+}
+
+.btn-roble-nav:hover {
+  background-color: var(--color-acento-hover);
+}
+
+/* Sección Hero */
+.hero-roble {
+  background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-oscuro) 100%);
+  padding: 2.5rem 0;
+}
+
+.badge-roble {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffd166;
+  border: 1px solid rgba(255, 209, 102, 0.45);
+  padding: 0.5rem 0.85rem;
+  font-weight: 600;
+}
+
+.caja-resumen-hero {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+/* Botones corporativos */
+.btn-acento {
+  background-color: var(--color-acento);
+  border: 1px solid var(--color-acento);
+  color: #ffffff;
+}
+
+.btn-acento:hover {
+  background-color: var(--color-acento-hover);
+  border-color: var(--color-acento-hover);
+  color: #ffffff;
+}
+
+.btn-outline-roble {
+  color: var(--color-primario);
+  border: 1px solid var(--color-primario);
+}
+
+.btn-outline-roble:hover {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+/* Secciones generales (uso explícito de modelo de caja) */
+.seccion-bloque {
+  padding: 4rem 0;
+}
+
+.bg-claro {
+  background-color: var(--color-claro);
+}
+
+.titulo-seccion {
+  color: var(--color-primario);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.subtitulo-seccion {
+  max-width: 680px;
+}
+
+/* Cajas de canales */
+.caja-canal {
+  background-color: #ffffff;
+  border: 1px solid var(--color-borde);
+  border-left: 5px solid var(--color-secundario);
+  border-radius: 10px;
+  padding: 1.75rem;
+}
+
+.caja-canal-destacada {
+  border-left-color: var(--color-acento);
+}
+
+/* Tarjetas reutilizables (.tarjeta-producto: clase compartida) */
+.tarjeta-producto {
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(27, 67, 50, 0.12);
+}
+
+.img-catalogo {
+  height: 165px;
+  object-fit: cover;
+  background-color: #e9f0ec;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+/* Tablas */
+.tabla-roble thead {
+  background-color: var(--color-primario);
+  color: #ffffff;
+}
+
+.tabla-roble thead th {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  border-color: var(--color-secundario);
+}
+
+/* Flujo de compra */
+.paso-flujo {
+  background-color: #ffffff;
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 1.75rem 1.25rem;
+}
+
+.numero-paso {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  line-height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-primario);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Formulario y LOPDP */
+.caja-formulario {
+  background-color: #ffffff;
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.aviso-lopdp {
+  background-color: #eef5f0;
+  border: 1px solid #b7d3c2;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* Pie de página */
+.pie-roble {
+  background-color: var(--color-oscuro);
+  border-top: 4px solid var(--color-acento);
+}
