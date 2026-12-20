@@ -27,7 +27,7 @@ kit-digital-el-roble/
 ├── index.html                  # Landing page principal (HTML5 + Bootstrap 5)
 ├── privacidad.html             # Página de Política de Privacidad (LOPDP)
 ├── README.md                   # Documentación general del repositorio
-│   └── styles.css              # Estilos corporativos y reglas responsive
+├── styles.css                  # Estilos corporativos y reglas responsive
 
 ├── img/
 │   ├── logo-el-roble.svg
