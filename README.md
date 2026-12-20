@@ -7,7 +7,7 @@ Proyecto final de la asignatura *Ofimática* (Período 2026-2)
 ## Integrantes y roles
 - *Erick Mathias Castillo Vargas* — Coordinación, arquitectura HTML y gestión de repositorio
 - *Joseph Vladimir Puebla Borja* — Estilos CSS, integración Bootstrap y análisis financiero
-- *Romina Cama Chichin* — Documentación, contenido comercial, validación LOPDP y pruebas móviles
+- *Romina Cama Chinchin* — Documentación, contenido comercial, validación LOPDP y pruebas móviles
 
 ## Enlaces oficiales del proyecto
 - *Sitio web publicado (GitHub Pages):* https://ersanzx.github.io/kit-digital-el-roble/
