@@ -292,14 +292,10 @@ body {
 /* =========================================================
    Mejora de enlaces en el Pie de página (.pie-roble)
    ========================================================= */
-.pie-roble a {
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.pie-roble a:hover {
-  color: #ffd166 !important;
-  text-decoration: underline;
+/* Pie de página */
+.pie-roble {
+  background-color: var(--color-oscuro);
+  border-top: 4px solid var(--color-acento);
 }
 
 
