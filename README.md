@@ -12,7 +12,7 @@ Proyecto final de la asignatura *Ofimática* (Período 2026-2)
 ## Enlaces oficiales del proyecto
 - *Sitio web publicado (GitHub Pages):* https://ersanzx.github.io/kit-digital-el-roble/
 - *Política de Privacidad en línea:* https://ersanzx.github.io/kit-digital-el-roble/privacidad.html
-- *Carpeta en la nube (Kit Digital en Google Drive):* [PEGA-AQUI-ENLACE-DRIVE]
+- *Carpeta en la nube (Kit Digital en Google Drive):* https://drive.google.com/drive/folders/1JSSuFpfsjsiTE3_enxvLYTE3jcXc2cuK?usp=drive_link
 
 ## Descripción
 Landing page comercial y documentación técnica de *Ferretería y Distribuidora "El Roble"* (Quito, Ecuador). Implementada con HTML5 semántico, CSS3 externo, Bootstrap 5.3 adaptable a dispositivos móviles, tablas sincronizadas con el control de ventas, acordeón de preguntas frecuentes y formulario con validaciones nativas y cumplimiento de la LOPDP.
